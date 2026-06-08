@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOUR TYPE CHOOSE</title>
+</head>
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background: #1a1a1a;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    h1{
+        color: #ff4d4d;
+    }
+    input ,button{
+        padding: 10px;
+        margin: 10px;
+        border-radius: 5px;
+        border: none;
+        font-size: 16px;
+    }
+    button{
+        background: #ff4d4d;
+        color: #fff;
+        cursor: crosshair;
+        transition: .3s ease-in;
+    }
+    button:hover{
+        background: #ff1a1a;
+    }
+    #results{
+        margin-top: 20px;
+        font-size: 20px;
+        color: #00ff99;
+    }
+</style>
+<body>
+    <h1>INTERACTIVE MATCH TEST</h1>
+    <P>DO I FIT YOU ? type yes or no </P>
+    <input type="text" id="choiceInput" placeholder="type yes or no">
+    <button onclick="checkChoice()">Submit</button>
+    <div id="result"></div>
+    <script>
+        function checkChoice() {
+            let choice = 
+            document.getElementById("choiceInput").value.toLowerCase();
+            let result = "";
+            if (choice === "yes") {
+                result = "she chose to go with you boss😎✨";
+            } else if (choice === "no"){
+                result = "she politely declined,we attack?";
+            } else {
+                results = "Invalid choice, she's thinking 😩";
+            }
+            document.getElementById('result').innerText = result;
+        }
+    </script>
+</body>
+</html>
